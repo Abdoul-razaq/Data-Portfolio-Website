@@ -103,9 +103,9 @@ export function Hero() {
                 initial={{ opacity: 0, y: 20, filter: "blur(4px)" }}
                 animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                 transition={{ duration: 0.8, delay: 0.45, ease: "easeOut" }}
-                className="mt-6 max-w-xl text-sm sm:text-base text-muted-foreground leading-relaxed text-justify"
+                className="mt-6 max-w-2xl text-sm sm:text-base text-muted-foreground leading-relaxed text-justify"
               >
-                Certified <span className="font-semibold text-foreground">Associate Data Engineer</span>, <span className="font-semibold text-foreground">Data Scientist Professional</span>, and <span className="font-semibold text-foreground">Associate Data Analyst</span> with industry credentials across <span className="font-semibold text-foreground">Microsoft Azure</span> and <span className="font-semibold text-foreground">AWS</span> cloud environments, paired with proven expertise in <span className="font-semibold text-foreground">Machine Learning</span> and predictive modeling. Combining engineering rigor with modern data practices to build robust models, extract actionable intelligence, and drive high-impact <span className="whitespace-nowrap">decision-making.</span>
+                Certified <span className="font-semibold text-foreground">Associate Data Engineer</span>, <span className="font-semibold text-foreground">Data Scientist Professional</span> and <span className="font-semibold text-foreground">Associate Data Analyst</span> with industry credentials across <span className="font-semibold text-foreground">Microsoft Azure</span> and <span className="font-semibold text-foreground">AWS</span> cloud environments, paired with proven expertise in <span className="font-semibold text-foreground">Machine Learning</span> and predictive modeling. Combining engineering rigor with modern data practices to build robust models, extract actionable intelligence, and drive high-impact <span className="whitespace-nowrap">decision-making.</span>
               </motion.p>
 
               <motion.div
